@@ -4,7 +4,7 @@
 
 ## Court terme
 
-- [ ] Stabiliser `pilot-gen/` sur les 181 clusters cibles.
+- [ ] Stabiliser `pilot-generator/` sur les 181 clusters cibles.
 - [ ] Premier banc d'essai RAG local sur un cluster pilote, avec protocole écrit.
 - [ ] Documenter le pipeline `.pdf` vers cluster Obsidian, de bout en bout.
 - [ ] Ouvrir un sous-projet `error-vault/` pour la mémoire d'erreurs locale.
@@ -27,7 +27,7 @@
 
 ## Cases fermées
 
-- [x] Bootstrap du projet `pilot-gen/`.
+- [x] Bootstrap du projet `pilot-generator/`.
 - [x] Génération du premier prompt pilote `C1.1 Fondamentaux Cybersec`.
 - [x] QC validé sur `C1.1` avec verdict OK 27/27.
-- [x] Subtree pilot-gen importé dans le dépôt principal.
+- [x] Subtree pilot-generator importé dans le dépôt principal.

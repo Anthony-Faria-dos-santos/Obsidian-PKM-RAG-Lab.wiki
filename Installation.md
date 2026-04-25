@@ -19,12 +19,12 @@ git clone <url-du-repo> obsidian-Brain
 cd obsidian-Brain
 ```
 
-## Initialiser pilot-gen
+## Initialiser pilot-generator
 
-Le sous-projet `pilot-gen/` a besoin des cinq curriculums sources. Si tu les as ailleurs sur le poste, copie-les ou crée des liens symboliques.
+Le sous-projet `pilot-generator/` a besoin des cinq curriculums sources. Si tu les as ailleurs sur le poste, copie-les ou crée des liens symboliques.
 
 ```powershell
-cd pilot-gen
+cd pilot-generator
 Copy-Item "C:\chemin\vers\curriculums\*.md" .\curriculums\
 ```
 
@@ -36,11 +36,11 @@ claude --model claude-opus-4-7
 claude --model "claude-sonnet-4-6[1m]"
 ```
 
-Au démarrage, Claude Code lit automatiquement `pilot-gen/CLAUDE.md` et `pilot-gen/STATUS.md`. Il affiche un résumé de session et propose la suite.
+Au démarrage, Claude Code lit automatiquement `pilot-generator/CLAUDE.md` et `pilot-generator/STATUS.md`. Il affiche un résumé de session et propose la suite.
 
 ## Vérifier que ça tourne
 
-Une fois Claude Code lancé dans `pilot-gen/`, tape :
+Une fois Claude Code lancé dans `pilot-generator/`, tape :
 
 ```
 /etat

@@ -1,6 +1,6 @@
-# pilot-gen, commandes slash
+# pilot-generator, commandes slash
 
-Toutes les commandes ci-dessous sont définies dans `pilot-gen/.claude/commands/`. Elles s'exécutent dans une session Claude Code ouverte à la racine de `pilot-gen/`.
+Toutes les commandes ci-dessous sont définies dans `pilot-generator/.claude/commands/`. Elles s'exécutent dans une session Claude Code ouverte à la racine de `pilot-generator/`.
 
 ## `/nouveau-pilote <ID>`
 
@@ -22,7 +22,7 @@ Déroulé :
 8. Ajout d'une entrée dans `CHANGELOG.md`.
 9. Proposition d'un commit Git (jamais automatique).
 
-Détail complet du protocole : [Pilot-Gen-Protocoles](Pilot-Gen-Protocoles.md).
+Détail complet du protocole : [Pilot-Generator-Protocoles](Pilot-Generator-Protocoles).
 
 ## `/qc <ID>`
 
@@ -102,4 +102,4 @@ Mécanique :
 
 ## Au démarrage de session
 
-Pas une commande, mais un comportement : à l'ouverture d'une session Claude Code dans `pilot-gen/`, le modèle lit `STATUS.md` et `CHANGELOG.md` automatiquement, affiche un résumé de trois lignes, et propose la suite (continuer un batch, générer un nouveau cluster, ou consulter l'état).
+Pas une commande, mais un comportement : à l'ouverture d'une session Claude Code dans `pilot-generator/`, le modèle lit `STATUS.md` et `CHANGELOG.md` automatiquement, affiche un résumé de trois lignes, et propose la suite (continuer un batch, générer un nouveau cluster, ou consulter l'état).

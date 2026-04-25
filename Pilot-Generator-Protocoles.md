@@ -1,4 +1,4 @@
-# pilot-gen, protocoles internes
+# pilot-generator, protocoles internes
 
 Détail bas niveau de ce qui se passe quand une commande est lancée. Sert de référence quand un comportement diverge.
 
@@ -119,7 +119,7 @@ git commit -m "feat(<DOMAINE>): generate prompt pilote <CLUSTER_ID> <TITLE>"
 
 ## Session recovery
 
-À chaque démarrage de session Claude Code dans `pilot-gen/` :
+À chaque démarrage de session Claude Code dans `pilot-generator/` :
 
 1. Lecture automatique de `STATUS.md` et affichage d'un résumé en trois lignes :
 

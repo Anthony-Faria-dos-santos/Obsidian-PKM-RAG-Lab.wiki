@@ -4,7 +4,7 @@ Règle d'or du labo : aucune donnée datée n'entre dans un cluster sans validat
 
 ## Phrase obligatoire dans tout prompt généré
 
-Tout prompt pilote produit par `pilot-gen/` doit inclure, mot pour mot ou en variation proche :
+Tout prompt pilote produit par `pilot-generator/` doit inclure, mot pour mot ou en variation proche :
 
 > Pour chaque fait daté (version, prix, URL, date de sortie), exécuter un WebSearch pour valider en 2026. Si la validation est impossible ou si les sources se contredisent, écrire explicitement `[NON_VERIFIE]` ou `[SOURCES_CONTRADICTOIRES]` et ne pas inventer.
 
